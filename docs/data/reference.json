@@ -1,0 +1,27 @@
+{
+  "archive": {
+    "page": "https://www.moex.com/ru/RegistrationSubscriptions/freeTrial.aspx",
+    "url": "https://fs.moex.com/files/9736/15369",
+    "sha256": "13c0cc79ede4252ec0b974abf3153a559b0100dc58d502f08cd2df4a017ee946",
+    "bytes": 206497776,
+    "member": "SBER.txt"
+  },
+  "session": {
+    "date": "2014-09-01", "board": "TQBR", "seccode": "SBER",
+    "price_step_rub": "0.01", "volume_unit": "shares",
+    "csv_name": "SBER-2014-09-01.csv",
+    "csv_sha256": "406dae135e4065cf27830ae7cba9acc76e62ee3dab69b0c699816ac7c10ce90f",
+    "records": 2511217, "adds": 1218346, "cancels": 1130157, "fills": 162714,
+    "first_record_time": "100000000", "last_record_time": "184427237"
+  },
+  "iss": {
+    "daily_url": "https://iss.moex.com/iss/history/engines/stock/markets/shares/boards/TQBR/securities/SBER.json?from=2014-09-01&till=2014-09-01&iss.meta=off",
+    "candles_url": "https://iss.moex.com/iss/engines/stock/markets/shares/boards/TQBR/securities/SBER/candles.json?from=2014-09-01&till=2014-09-01&interval=1&iss.meta=off",
+    "minute_bar_count": 520,
+    "minute_bar_sha256": "d2a06cda1abdecf18008d8c26a3a3fdf64e8d9f671ee242c4a13158082ec054c",
+    "daily": {"count": 81510, "volume": 164429290, "value_rub": "12118090739.30", "open": "73.51", "high": "74.94", "low": "72.52", "close": "73.68"},
+    "minute_totals": {"volume": 163677320, "value_rub": "12062747408.50", "open": "73.50", "high": "74.94", "low": "72.52", "close": "73.74"}
+  },
+  "price_step_source": "https://fs.moex.com/f/2970/akcii.pdf",
+  "format_source": "https://fs.moex.com/f/3200/detailed-file-layout.pdf"
+}

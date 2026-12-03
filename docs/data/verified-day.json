@@ -1,0 +1,24 @@
+{
+  "close": "73.74",
+  "daily_iss_minus_orderlog": {
+    "shares": 751970,
+    "unique_trades": 153,
+    "value_rub": "55343330.80"
+  },
+  "fill_legs": 162714,
+  "high": "74.94",
+  "iss_minutes_matched": 520,
+  "low": "72.52",
+  "minute_bar_sha256": "d2a06cda1abdecf18008d8c26a3a3fdf64e8d9f671ee242c4a13158082ec054c",
+  "open": "73.50",
+  "opening_quotes_checked_by_hand": 8,
+  "outcomes": {
+    "pass": 2510527,
+    "repair": 690
+  },
+  "quotes_checked": 2511217,
+  "raw_events": 2511217,
+  "unique_trades": 81357,
+  "value_rub": "12062747408.50",
+  "volume_shares": 163677320
+}

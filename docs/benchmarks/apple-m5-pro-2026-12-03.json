@@ -1,0 +1,318 @@
+{
+  "date": "2026-12-03",
+  "machine": {
+    "model": "Apple M5 Pro",
+    "cores": 15,
+    "memory_GB": 48,
+    "os": "macOS 26.6 arm64",
+    "compiler": "Apple Clang 21.0.0",
+    "cmake": "4.5.1",
+    "build_type": "Release",
+    "benchmark": "Google Benchmark v1.9.1"
+  },
+  "minimum_time_seconds_per_repetition": 0.15,
+  "repetitions": 5,
+  "time_basis": "benchmark thread CPU time, single-thread benchmark",
+  "peak_rss_bytes_whole_benchmark_process": 183943168,
+  "real_input": {
+    "instrument": "SBER",
+    "board": "TQBR",
+    "date": "2014-09-01",
+    "price_step": "0.01",
+    "csv_sha256": "406dae135e4065cf27830ae7cba9acc76e62ee3dab69b0c699816ac7c10ce90f",
+    "events": 2511217,
+    "level_updates": 2483834,
+    "max_bid_levels": 302,
+    "max_ask_levels": 336
+  },
+  "runs": {
+    "PriceLevels/Map/depth_16": [
+      {
+        "cpu_ns_per_trace": 2687294.871794874,
+        "wall_ns_per_trace": 2689422.5410591713,
+        "items_per_second": 37212142.60838034,
+        "iterations": 78
+      },
+      {
+        "cpu_ns_per_trace": 2697948.7179487147,
+        "wall_ns_per_trace": 2701927.883884846,
+        "items_per_second": 37065196.73065962,
+        "iterations": 78
+      },
+      {
+        "cpu_ns_per_trace": 2703064.1025640997,
+        "wall_ns_per_trace": 2705251.0756617174,
+        "items_per_second": 36995053.09738714,
+        "iterations": 78
+      },
+      {
+        "cpu_ns_per_trace": 2705410.256410254,
+        "wall_ns_per_trace": 2707861.641493554,
+        "items_per_second": 36962970.68552097,
+        "iterations": 78
+      },
+      {
+        "cpu_ns_per_trace": 2673589.7435897402,
+        "wall_ns_per_trace": 2675650.641322136,
+        "items_per_second": 37402896.32684382,
+        "iterations": 78
+      }
+    ],
+    "PriceLevels/Vector/depth_16": [
+      {
+        "cpu_ns_per_trace": 1495049.2957746477,
+        "wall_ns_per_trace": 1496533.1549165954,
+        "items_per_second": 66887426.5769182,
+        "iterations": 142
+      },
+      {
+        "cpu_ns_per_trace": 1494218.3098591573,
+        "wall_ns_per_trace": 1495994.7176566217,
+        "items_per_second": 66924624.96288501,
+        "iterations": 142
+      },
+      {
+        "cpu_ns_per_trace": 1469049.2957746475,
+        "wall_ns_per_trace": 1470495.8942364638,
+        "items_per_second": 68071235.10941735,
+        "iterations": 142
+      },
+      {
+        "cpu_ns_per_trace": 1470197.1830985888,
+        "wall_ns_per_trace": 1471595.9518019792,
+        "items_per_second": 68018087.06315157,
+        "iterations": 142
+      },
+      {
+        "cpu_ns_per_trace": 1475035.2112676038,
+        "wall_ns_per_trace": 1476221.2473138326,
+        "items_per_second": 67794991.76434088,
+        "iterations": 142
+      }
+    ],
+    "PriceLevels/Map/depth_128": [
+      {
+        "cpu_ns_per_trace": 3704410.714285709,
+        "wall_ns_per_trace": 3707832.590277706,
+        "items_per_second": 26994846.87655164,
+        "iterations": 56
+      },
+      {
+        "cpu_ns_per_trace": 3688160.714285698,
+        "wall_ns_per_trace": 3691700.1416441053,
+        "items_per_second": 27113785.907609895,
+        "iterations": 56
+      },
+      {
+        "cpu_ns_per_trace": 3787625.0000000084,
+        "wall_ns_per_trace": 3793040.1782172597,
+        "items_per_second": 26401768.91851748,
+        "iterations": 56
+      },
+      {
+        "cpu_ns_per_trace": 3712232.1428571446,
+        "wall_ns_per_trace": 3715369.039647547,
+        "items_per_second": 26937970.51254298,
+        "iterations": 56
+      },
+      {
+        "cpu_ns_per_trace": 3630874.9999999856,
+        "wall_ns_per_trace": 3634351.176775194,
+        "items_per_second": 27541570.558061182,
+        "iterations": 56
+      }
+    ],
+    "PriceLevels/Vector/depth_128": [
+      {
+        "cpu_ns_per_trace": 2427647.0588235245,
+        "wall_ns_per_trace": 2431331.3639996685,
+        "items_per_second": 41192149.26096446,
+        "iterations": 85
+      },
+      {
+        "cpu_ns_per_trace": 2425658.8235294214,
+        "wall_ns_per_trace": 2427744.6134125483,
+        "items_per_second": 41225913.153976195,
+        "iterations": 85
+      },
+      {
+        "cpu_ns_per_trace": 2410741.1764705926,
+        "wall_ns_per_trace": 2412969.117765041,
+        "items_per_second": 41481018.77382102,
+        "iterations": 85
+      },
+      {
+        "cpu_ns_per_trace": 2444764.705882348,
+        "wall_ns_per_trace": 2446821.575765224,
+        "items_per_second": 40903731.864007205,
+        "iterations": 85
+      },
+      {
+        "cpu_ns_per_trace": 2434988.235294115,
+        "wall_ns_per_trace": 2437577.9417288653,
+        "items_per_second": 41067960.22688845,
+        "iterations": 85
+      }
+    ],
+    "PriceLevels/Map/depth_1024": [
+      {
+        "cpu_ns_per_trace": 4881139.534883711,
+        "wall_ns_per_trace": 4885679.278739316,
+        "items_per_second": 20487019.32926456,
+        "iterations": 43
+      },
+      {
+        "cpu_ns_per_trace": 4894930.232558135,
+        "wall_ns_per_trace": 4899399.230516581,
+        "items_per_second": 20429300.36772742,
+        "iterations": 43
+      },
+      {
+        "cpu_ns_per_trace": 4908581.395348841,
+        "wall_ns_per_trace": 4913231.579933402,
+        "items_per_second": 20372484.827236574,
+        "iterations": 43
+      },
+      {
+        "cpu_ns_per_trace": 4872000.000000013,
+        "wall_ns_per_trace": 4876076.557868442,
+        "items_per_second": 20525451.559934262,
+        "iterations": 43
+      },
+      {
+        "cpu_ns_per_trace": 4884534.88372094,
+        "wall_ns_per_trace": 4888658.904535479,
+        "items_per_second": 20472778.346466023,
+        "iterations": 43
+      }
+    ],
+    "PriceLevels/Vector/depth_1024": [
+      {
+        "cpu_ns_per_trace": 5925342.857142825,
+        "wall_ns_per_trace": 5929966.656757252,
+        "items_per_second": 16876660.542849932,
+        "iterations": 35
+      },
+      {
+        "cpu_ns_per_trace": 5926028.57142856,
+        "wall_ns_per_trace": 5930842.858340059,
+        "items_per_second": 16874707.705955844,
+        "iterations": 35
+      },
+      {
+        "cpu_ns_per_trace": 5989171.428571437,
+        "wall_ns_per_trace": 5994360.7143525565,
+        "items_per_second": 16696800.415988835,
+        "iterations": 35
+      },
+      {
+        "cpu_ns_per_trace": 6070114.28571429,
+        "wall_ns_per_trace": 6077255.947249277,
+        "items_per_second": 16474154.405188877,
+        "iterations": 35
+      },
+      {
+        "cpu_ns_per_trace": 6012257.14285713,
+        "wall_ns_per_trace": 6017078.572352017,
+        "items_per_second": 16632688.460240783,
+        "iterations": 35
+      }
+    ],
+    "OrderBook/Replay/depth_128": [
+      {
+        "cpu_ns_per_trace": 5737777.777777768,
+        "wall_ns_per_trace": 5743655.085097998,
+        "items_per_second": 17428350.116189033,
+        "iterations": 36
+      },
+      {
+        "cpu_ns_per_trace": 5732527.7777777985,
+        "wall_ns_per_trace": 5737320.584658947,
+        "items_per_second": 17444311.458489742,
+        "iterations": 36
+      },
+      {
+        "cpu_ns_per_trace": 5662583.333333347,
+        "wall_ns_per_trace": 5667712.972758131,
+        "items_per_second": 17659784.256302293,
+        "iterations": 36
+      },
+      {
+        "cpu_ns_per_trace": 5626777.777777746,
+        "wall_ns_per_trace": 5632252.33539318,
+        "items_per_second": 17772160.897296757,
+        "iterations": 36
+      },
+      {
+        "cpu_ns_per_trace": 6198111.111111102,
+        "wall_ns_per_trace": 6254456.025393059,
+        "items_per_second": 16133947.61845009,
+        "iterations": 36
+      }
+    ],
+    "PriceLevels/Map/real": [
+      {
+        "cpu_ns_per_trace": 53563750.00000036,
+        "wall_ns_per_trace": 53885312.51810491,
+        "items_per_second": 46371547.921868496,
+        "iterations": 4
+      },
+      {
+        "cpu_ns_per_trace": 53832749.99999976,
+        "wall_ns_per_trace": 54330520.797520876,
+        "items_per_second": 46139831.23656159,
+        "iterations": 4
+      },
+      {
+        "cpu_ns_per_trace": 53239000.00000048,
+        "wall_ns_per_trace": 53841343.73161942,
+        "items_per_second": 46654407.48323555,
+        "iterations": 4
+      },
+      {
+        "cpu_ns_per_trace": 52375249.99999987,
+        "wall_ns_per_trace": 52783333.230763674,
+        "items_per_second": 47423811.8195141,
+        "iterations": 4
+      },
+      {
+        "cpu_ns_per_trace": 51116749.99999982,
+        "wall_ns_per_trace": 51224458.49701762,
+        "items_per_second": 48591391.27585398,
+        "iterations": 4
+      }
+    ],
+    "PriceLevels/Vector/real": [
+      {
+        "cpu_ns_per_trace": 32419333.333333354,
+        "wall_ns_per_trace": 32609173.678793013,
+        "items_per_second": 76615825.94747984,
+        "iterations": 6
+      },
+      {
+        "cpu_ns_per_trace": 32178333.333333123,
+        "wall_ns_per_trace": 32219187.47294694,
+        "items_per_second": 77189641.06282745,
+        "iterations": 6
+      },
+      {
+        "cpu_ns_per_trace": 32072833.33333333,
+        "wall_ns_per_trace": 32092770.83321164,
+        "items_per_second": 77443547.75848721,
+        "iterations": 6
+      },
+      {
+        "cpu_ns_per_trace": 32066666.666666538,
+        "wall_ns_per_trace": 32085958.363798756,
+        "items_per_second": 77458440.74844106,
+        "iterations": 6
+      },
+      {
+        "cpu_ns_per_trace": 32081000.0000004,
+        "wall_ns_per_trace": 32107708.3159859,
+        "items_per_second": 77423833.42165048,
+        "iterations": 6
+      }
+    ]
+  }
+}

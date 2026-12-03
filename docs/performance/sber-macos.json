@@ -1,0 +1,39 @@
+{
+  "platform": "macOS-26.6-arm64-arm-64bit",
+  "architecture": "arm64",
+  "input_sha256": "406dae135e4065cf27830ae7cba9acc76e62ee3dab69b0c699816ac7c10ce90f",
+  "runs": [
+    {
+      "seconds": 1.8459,
+      "events_per_second": 1360428,
+      "peak_rss_mib": 1.766
+    },
+    {
+      "seconds": 1.9278,
+      "events_per_second": 1302626,
+      "peak_rss_mib": 1.766
+    },
+    {
+      "seconds": 1.9183,
+      "events_per_second": 1309108,
+      "peak_rss_mib": 1.781
+    },
+    {
+      "seconds": 1.8276,
+      "events_per_second": 1374067,
+      "peak_rss_mib": 1.766
+    },
+    {
+      "seconds": 1.8376,
+      "events_per_second": 1366562,
+      "peak_rss_mib": 1.75
+    }
+  ],
+  "median_events_per_second": 1360428,
+  "max_peak_rss_mib": 1.781,
+  "output_sha256": {
+    "best_quotes.csv": "feeb162346ee2c832d5b500d294353a7b66488c3fab87366d34abc0c928a6c4b",
+    "events.csv": "479e2fee14b7ff9ed2b1f1077952f9ba88c1712a65b3d964bff3c7b628b8c777",
+    "quality_report.json": "f6503496a47e07bb8b54e740b74c107e520c5d3ff88413ff5d5d135eed34ce79"
+  }
+}
