@@ -1,0 +1,22 @@
+{
+  "start_hhmmss_us": "100000001445",
+  "end_exclusive_hhmmss_us": "100014857402",
+  "type_a": {
+    "url": "https://fs.moex.com/f/21686/orderlog20241001.zip",
+    "member": "OrderLog20241001.txt",
+    "sha256": "941c58c975597a0706270cc0a023f426a11989b67b0f8e776aa9b6da430846e0"
+  },
+  "type_b": {
+    "url": "https://fs.moex.com/f/21691/orderlog20141001.zip",
+    "member": "OrderLog20141001.txt",
+    "sha256": "8aeb4162e79b6887d68c3c515197ca2f08c79b6be9dc238fb1bd11fcd2f84d3d"
+  },
+  "verified": {
+    "quote_update_rows": 88303,
+    "symbols_with_published_quotes": 367,
+    "event_rows_in_window": 499999,
+    "instrument_microsecond_snapshots": 189617,
+    "type_a_rows_replayed": 500000,
+    "trade_side_rows": 40942
+  }
+}

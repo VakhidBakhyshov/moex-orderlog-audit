@@ -50,12 +50,14 @@ python3 scripts/verify_reference_day.py data/raw/SBER-2014-09-01.csv runs/sber
 
 Для приёмки полного дня используйте `validate_day.py`. Перед публикацией он проверяет контрольную сумму входа, число строк и обе стороны каждой сделки. Ожидаемые значения берите у поставщика или из ранее проверенной копии. При расхождении команда возвращает ненулевой код. В принятом каталоге вместе с результатами восстановления стакана хранится протокол сверки сделок. [Формат и диагностика](docs/trade-audit.md)
 
+Для внешней проверки стакана взяты два биржевых образца за 1 октября 2024 года. На общем интервале почти в 15 секунд совпали 88 303 обновления лучших цен и объёмов по 367 инструментам. [Данные и команда сверки с Top of the Book](docs/data/README.md#сверка-лучших-котировок-с-лентой-moex-за-1-октября-2024-года)
+
 ## Как устроен проект
 
 - [Требования, тесты и сценарий защиты](docs/requirements.md)
 - [Архитектура и контракт файлов](docs/design.md)
 - [Проверка переносимости и контрольные суммы](docs/portability.md)
-- [Замеры дерева и вектора](docs/adr/0001-price-level-storage.md) и [пять сквозных прогонов CLI](docs/performance/sber-macos.json)
+- [Замеры дерева и вектора](docs/adr/0001-price-level-storage.md) и [пять сквозных прогонов CLI версии 1.1](docs/performance/sber-macos-1.1.json)
 - [Сборка и тесты в GitHub Actions](https://github.com/Warlordg9/moex-orderlog-audit/actions/workflows/ci.yml)
 - [Архив HTML-документации публичного C++ API в результатах сборки Docs](https://github.com/Warlordg9/moex-orderlog-audit/actions/workflows/docs.yml)
 

@@ -2,6 +2,7 @@
 import hashlib
 import json
 from pathlib import Path
+import shlex
 import subprocess
 import sys
 import tempfile
@@ -9,7 +10,6 @@ import tempfile
 
 ROOT = Path(__file__).resolve().parents[1]
 SCRIPT = ROOT / "scripts" / "validate_day.py"
-OLV = Path(sys.argv[1]).resolve() if len(sys.argv) > 1 else ROOT / "build" / "olv"
 SOURCE = b"""NO,SECCODE,BUYSELL,TIME,ORDERNO,ACTION,PRICE,VOLUME,TRADENO,TRADEPRICE
 1,SBER,B,100000000,11,1,100.00,10,,
 2,SBER,S,100000001,12,1,100.00,10,,
@@ -24,6 +24,13 @@ def files(path):
 
 with tempfile.TemporaryDirectory() as work:
     directory = Path(work)
+    command = sys.argv[1:] or [str(ROOT / "build" / "olv")]
+    olv = command[0]
+    if len(command) > 1:
+        # The public CLI accepts one executable path. CMake may supply an emulator and flags.
+        olv = directory / "emulated-olv"
+        olv.write_text("#!/bin/sh\nexec " + shlex.join(command) + ' "$@"\n')
+        olv.chmod(0o700)
     manifest = directory / "input.manifest"
     source = directory / "orderlog.csv"
     source.write_bytes(SOURCE)
@@ -35,7 +42,7 @@ with tempfile.TemporaryDirectory() as work:
         manifest.write_text(f"data_rows=4\nsha256={hashlib.sha256(data).hexdigest()}\n")
 
     def run(out=dest, data=None, success=False):
-        command = [sys.executable, SCRIPT, source if data is None else "-", "--olv", OLV,
+        command = [sys.executable, SCRIPT, source if data is None else "-", "--olv", olv,
                    "--instruments", ROOT / "docs" / "data" / "instruments.csv",
                    "--out", out, "--manifest", manifest, "--source-id", "fixture",
                    "--boundaries", bounds]
